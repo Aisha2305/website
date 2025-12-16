@@ -1,0 +1,48 @@
+ body {
+            font-family: "Poppins", sans-serif;
+            background-color: #f5f7fa;
+            padding: 100px;
+            
+        }
+        h2{
+            text-align: center;
+            margin-bottom: 30px;
+            background-color: #0f58d5;
+            padding: 10px;
+            color: #f5f7fa;
+            border: 2px solid darkblue;
+        }
+
+        table {
+            width: 800px;
+            margin: auto;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            border-radius: 10px;
+            border: 2px solid darkblue;
+        }
+
+        /* Beautiful Gradient Header */
+        th {
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: white;
+            padding: 12px;
+            font-size: 18px;
+            letter-spacing: 1px;
+            border: 2px solid darkblue;
+        }
+
+        td {
+            padding: 12px;
+            text-align: left;
+            font-size: 16px;
+            border-bottom: 1px solid #e6e6e6;
+            border: 2px solid darkblue;
+        }
+
+       
+        tr:hover {
+            background-color:#89d9f6 ;
+            cursor: pointer;
+        }
+      
